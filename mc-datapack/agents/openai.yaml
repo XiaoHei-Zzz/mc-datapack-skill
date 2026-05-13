@@ -1,0 +1,4 @@
+interface:
+  display_name: "MC Datapack"
+  short_description: "Build Minecraft datapacks"
+  default_prompt: "Use $mc-datapack to evaluate and implement a Minecraft datapack request."
